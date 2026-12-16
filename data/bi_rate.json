@@ -1,9 +1,13 @@
 {
   "source": "Bank Indonesia",
   "source_url": "https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx",
-  "updated_at": "2026-12-16T04:37:11.033793+00:00",
+  "updated_at": "2026-12-16T14:29:09.717148+00:00",
   "note": "Data yang diambil adalah baris yang tersedia pada tabel halaman BI Rate saat ini; halaman dapat menampilkan data per halaman.",
   "data": [
+    {
+      "date": "2026-12-16",
+      "rate": 6.25
+    },
     {
       "date": "2026-11-18",
       "rate": 6.0
@@ -38,10 +42,6 @@
     },
     {
       "date": "2026-04-22",
-      "rate": 4.75
-    },
-    {
-      "date": "2026-03-17",
       "rate": 4.75
     }
   ]
